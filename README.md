@@ -5,7 +5,7 @@
 
 <h1 align="center">Hi 👋, I'm Afra Anjum</h1>
 
-<h3 align="center">💜 Frontend Developer | MERN Stack Learner 🇧🇩</h3>
+<h3 align="center">💜 MERN Stack Developer</h3>
 
 <p align="center">
   Building responsive, user-friendly, and modern web experiences.
@@ -13,16 +13,26 @@
 
 ---
 
-## 👩‍💻 About Me
+## ## Hey there! I'm a MERN Stack Developer Who Loves Building Things 🚀
 
-I'm a passionate Frontend Developer from Bangladesh who enjoys creating responsive, interactive, and visually appealing websites. I love exploring modern technologies, learning new skills, and building projects to improve my development journey.
+I'm a passionate **MERN Stack Developer from Bangladesh** who loves turning ideas into interactive, user-friendly, and impactful web applications. I enjoy exploring new technologies, solving problems, and bringing creative ideas to life through code.
 
-- 🌱 Currently learning **MERN Stack Development**
-- 💻 Practicing **React.js, TypeScript, Tailwind CSS, and Next.js**
-- 🗄️ Learning **MongoDB** and database integration
-- 🔐 Exploring **Authentication with Better Auth**
-- 🚀 Building modern web applications and improving my coding skills
-- 🎯 Working toward becoming a skilled Full-Stack Developer
+I work with modern web technologies, including **MongoDB, Express.js, React.js, and Node.js**, along with TypeScript, Next.js, and Tailwind CSS to build responsive and dynamic web experiences.
+
+### 💻 What I Do
+- 🎨 Build modern, responsive, and interactive user interfaces.
+- ⚙️ Develop RESTful APIs and backend functionality.
+- 🗄️ Work with MongoDB for database management and integration.
+- 🔐 Implement authentication and authorization using Better Auth.
+- 🚀 Create full-stack applications with a focus on clean code and user experience.
+
+### 🌱 Beyond Coding
+I'm passionate about continuous learning, exploring emerging technologies, and improving my problem-solving skills. I enjoy working on real-world projects that challenge me to think creatively and grow as a developer.
+
+### 🎯 My Goal
+To become a skilled and confident Full-Stack Developer, build scalable applications, and contribute to meaningful projects that make a difference.
+
+**Code. Create. Learn. Repeat.** ✨
 
 ---
 

@@ -13,7 +13,7 @@
 
 ---
 
-Hey there! I'm a MERN Stack Developer Who Loves Building Things 🚀
+## Hey there! I'm a MERN Stack Developer Who Loves Building Things 🚀
 
 I'm a passionate **MERN Stack Developer from Bangladesh** who loves turning ideas into interactive, user-friendly, and impactful web applications. I enjoy exploring new technologies, solving problems, and bringing creative ideas to life through code.
 
@@ -36,13 +36,40 @@ To become a skilled and confident Full-Stack Developer, build scalable applicati
 
 ---
 
-## 🛠️ Languages and Tools
+## 🛠️ Technical Skills & Technologies
 
-<p align="center">
-  <img src="https://skillicons.dev/icons?i=html,css,js,ts,bootstrap,tailwind,jquery,react,nextjs,nodejs,express,mongodb,git,github,vscode&perline=5" alt="Languages and Tools" />
-</p>
+### 🎨 Frontend Development
 
----
+\<p align="center">
+&#x20; \<img src="[https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,jquery&perline=5](https://skillicons.dev/icons?i=html,css,js,ts,react,nextjs,tailwind,bootstrap,jquery\&perline=5)" />
+\</p>
+
+### ⚙️ Backend Development
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=nodejs,express&perline=5](https://skillicons.dev/icons?i=nodejs,express\&perline=5)" /> \</p>
+
+### 🗄️ Database & Authentication
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=mongodb&perline=5](https://skillicons.dev/icons?i=mongodb\&perline=5)" />   \<br/>   \<img src="[https://img.shields.io/badge/Better%20Auth-000000?style=for-the-badge](https://img.shields.io/badge/Better%20Auth-000000?style=for-the-badge)" />   \<img src="[https://img.shields.io/badge/JWT-000000?style=for-the-badge&logo=jsonwebtokens&logoColor=white](https://img.shields.io/badge/JWT-000000?style=for-the-badge\&logo=jsonwebtokens\&logoColor=white)" /> \</p>
+
+### 🎨 UI Libraries & Styling
+
+\<p align="center">   \<img src="[https://img.shields.io/badge/Shadcn%20UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white](https://img.shields.io/badge/Shadcn%20UI-000000?style=for-the-badge\&logo=shadcnui\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white](https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge\&logo=daisyui\&logoColor=white)" />   \<img src="[https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge&logo=framer&logoColor=white](https://img.shields.io/badge/Framer%20Motion-0055FF?style=for-the-badge\&logo=framer\&logoColor=white)" />   \<img src="[https://skillicons.dev/icons?i=tailwind,bootstrap](https://skillicons.dev/icons?i=tailwind,bootstrap)" /> \</p>
+
+### 🔧 Development Tools & Platforms
+
+\<p align="center">   \<img src="[https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify,figma,canva&perline=5](https://skillicons.dev/icons?i=git,github,vscode,postman,vercel,netlify,figma,canva\&perline=5)" />   \<img src="[https://skillicons.dev/icons?i=stripe&perline=5](https://skillicons.dev/icons?i=stripe\&perline=5)" /> \</p>
+
+### 🤖 AI Tools
+
+\<p align="center">
+&#x20; \<img src="[https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge&logo=openai&logoColor=white](https://img.shields.io/badge/ChatGPT-74AA9C?style=for-the-badge\&logo=openai\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Claude-D97757?style=for-the-badge&logo=claude&logoColor=white](https://img.shields.io/badge/Claude-D97757?style=for-the-badge\&logo=claude\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge\&logo=googlegemini\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/OpenCode-000000?style=for-the-badge&logo=opencode&logoColor=white](https://img.shields.io/badge/OpenCode-000000?style=for-the-badge\&logo=opencode\&logoColor=white)" />
+&#x20; \<img src="[https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge&logo=githubcopilot&logoColor=white](https://img.shields.io/badge/GitHub%20Copilot-000000?style=for-the-badge\&logo=githubcopilot\&logoColor=white)" />
+\</p>
+
 
 ## 🌐 Connect With Me
 

@@ -61,10 +61,9 @@ To become a skilled and confident Full-Stack Developer, build scalable applicati
 </p>
 
 
-### 🎨 UI Libraries & Styling
+### 🎨 UI Libraries 
 
 <p align="center">
-  <img src="https://skillicons.dev/icons?i=tailwind,bootstrap" alt="Tailwind CSS and Bootstrap" />
   <img src="https://img.shields.io/badge/Shadcn_UI-000000?style=for-the-badge&logo=shadcnui&logoColor=white" alt="Shadcn UI" />
   <img src="https://img.shields.io/badge/HeroUI-7828C8?style=for-the-badge" alt="HeroUI" />
   <img src="https://img.shields.io/badge/DaisyUI-5A0EF8?style=for-the-badge&logo=daisyui&logoColor=white" alt="DaisyUI" />

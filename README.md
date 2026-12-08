@@ -13,7 +13,7 @@
 
 ---
 
-## ## Hey there! I'm a MERN Stack Developer Who Loves Building Things 🚀
+Hey there! I'm a MERN Stack Developer Who Loves Building Things 🚀
 
 I'm a passionate **MERN Stack Developer from Bangladesh** who loves turning ideas into interactive, user-friendly, and impactful web applications. I enjoy exploring new technologies, solving problems, and bringing creative ideas to life through code.
 
